@@ -11,6 +11,8 @@ El programa:
 * mediante un identificador y una contraseña.
 
 Proyecto:
+
+El proposito de este proyecto es simular un sistema de administracion de citas.
 ![](https://github.com/lilycsilva/Evidencia/blob/master/Java.%20Diagrama%20de%20flujo%20E1.png)
 ![](https://github.com/lilycsilva/Evidencia/blob/master/Diagrama%20Clases%20Evidencia%20Java.png)
 
