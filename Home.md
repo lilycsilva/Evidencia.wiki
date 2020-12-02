@@ -10,6 +10,7 @@ El programa:
 * mediante un identificador y una contraseña.
 
 Proyecto:
+![](https://github.com/lilycsilva/Evidencia/blob/master/Java.%20Diagrama%20de%20flujo%20E1.png)
 
 Guia: 
 Para usar el programa por primera vez, el id del administrador es **20000** y la contraseña es _password_. Después sigue las instrucciones del menu en pantalla. 
