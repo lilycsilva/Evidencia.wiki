@@ -1,7 +1,7 @@
 Welcome to the Evidencia wiki!
 
 Acerca de:
-El programa: 
+\nEl programa: 
 * Da de alta doctores.
 * Da de alta pacientes.
 * Crea citas con fecha y hora.
